@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ee">
+  <title>Wesite — Design e desenvolvimento de sites à medida</title>
+  <meta name="description" content="Somos a Mía e o Dionisie. Na Wesite criamos sites à medida, portefólios e lojas online. Conta-nos a tua ideia.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:title" content="Wesite — O teu próximo site começa aqui.">
+  <meta property="og:description" content="Design e desenvolvimento de sites pela Mía e pelo Dionisie, a partir de Portugal.">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./site.css?v=pointer2">
+  <link rel="stylesheet" href="./sections.css?v=doce-device">
+  <script defer src="./menu.js?v=edicao"></script>
+  <script defer src="./gallery.js?v=trabalhos"></script>
+  <script defer src="./key.js?v=pointer2"></script>
+  <script defer src="./orcamento.js?v=whatsapp"></script>
+  <script defer src="./retratos.js"></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#principal">Saltar para o conteúdo</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
+      <a class="wordmark" href="#inicio" aria-label="Wesite, início">wesite<span class="brand-star" aria-hidden="true">✦</span></a>
+      <div class="nav-layer">
+        <div class="backdrop"></div>
+        <nav id="menu" aria-label="Navegação principal">
+          <div class="drawer-head"><span class="wordmark" aria-hidden="true">wesite<span class="brand-star">✦</span></span><button class="menu-close" type="button" aria-label="Fechar menu">×</button></div>
+          <a href="#trabalhos">Portefólio</a>
+          <a href="#portfolio">Bastidores</a>
+          <a href="#precos">Serviços e preços</a>
+          <a href="#estudio">Estúdio</a>
+          <a class="drawer-contact" href="#contacto">Contacto</a>
+        </nav>
+      </div>
+      <a href="#contacto" class="pill nav-cta">Contacto <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="principal" tabindex="-1">
+    <section class="cover" aria-labelledby="hero-title">
+      <div class="wrap cover-layout">
+        <div class="cover-copy"><h1 id="hero-title">A tua ideia,<br><em>em linha.</em></h1>
+          <p>Design e desenvolvimento de sites pela Mía e pelo Dionisie, a partir de Portugal.</p>
+          <a class="cover-cta" href="#precos">Ver preços <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="key-stage">
+          <button type="button" class="key-art" aria-label="Pausar rotação da tecla W">
+            <canvas id="wesite-key" width="640" height="460" aria-hidden="true">Wesite</canvas>
+          </button>
+          <div class="key-actions">
+            <a href="#trabalhos">Explorar o portefólio ↘</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="work" id="trabalhos" tabindex="-1" aria-labelledby="work-title">
+      <div class="wrap">
+        <h2 id="work-title">Portefólio</h2>
+        <article class="featured-project" aria-labelledby="doce-title">
+          <div class="featured-copy">
+            <h3 id="doce-title">Doce <em>Família</em></h3>
+            <p>Criámos o site da Doce Família, em Portimão, para que os clientes possam explorar o menu de doces artesanais e encomendar em português, inglês ou espanhol.</p>
+            <div class="project-links">
+              <a class="text-link" href="https://miacandelariaofc-cell.github.io/doce/">Visitar o site <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://wa.me/34607659839?text=Ol%C3%A1%2C%20M%C3%ADa!%20Vi%20o%20site%20da%20Doce%20Fam%C3%ADlia%20e%20gostava%20de%20falar%20sobre%20um%20projeto%20parecido.">Quero um site deste género <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <fieldset class="project-preview">
+            <legend class="preview-legend">Pré-visualização do site Doce Família</legend>
+            <div class="preview-options">
+              <label><input type="radio" name="doce-device" value="desktop" checked>Computador</label>
+              <label><input type="radio" name="doce-device" value="mobile">Telemóvel</label>
+            </div>
+            <div class="preview-stage">
+              <img src="./assets/doce-familia.png" width="1280" height="820" alt="Página inicial da Doce Família com uma caixa de pequeno-almoço e acesso ao menu e às encomendas." loading="lazy" decoding="async">
+              <img class="phone-shot" src="./assets/doce-mobile.png" width="390" height="844" alt="Página inicial da Doce Família vista num telemóvel." loading="lazy" decoding="async">
+            </div>
+          </fieldset>
+        </article>
+      </div>
+    </section>
+    <section class="portfolio" id="portfolio" tabindex="-1" aria-labelledby="portfolio-title">
+      <div class="wrap">
+        <div class="collection-intro">
+          <h2 id="portfolio-title">Bastidores</h2>
+          <p>O dia a dia no estúdio, em vídeo e fotografia.</p>
+        </div>
+        <div class="gallery-toolbar" hidden>
+          <div class="media-switch" role="group" aria-label="Tipo de conteúdo">
+            <button type="button" aria-controls="clips" aria-pressed="true">Vídeos</button>
+            <button type="button" aria-controls="photos" aria-pressed="false">Fotografias</button>
+          </div>
+          <div class="rail-controls">
+            <button type="button" aria-label="Anterior" disabled>←</button>
+            <button type="button" aria-label="Seguinte">→</button>
+          </div>
+        </div>
+        <div class="video-grid media-rail" id="clips" aria-label="Vídeos" role="region" tabindex="0">
+          
+          
+            <button type="button" class="video-card" aria-label="Reproduzir vídeo dos bastidores, 1 de 5">
+              <video muted playsinline loop preload="none" disablepictureinpicture poster="./assets/videos/bastidores-1.jpg" src="./assets/videos/bastidores-1.mp4"></video>
+            </button>
+            <button type="button" class="video-card" aria-label="Reproduzir vídeo dos bastidores, 2 de 5">
+              <video muted playsinline loop preload="none" disablepictureinpicture poster="./assets/videos/bastidores-3.jpg" src="./assets/videos/bastidores-3.mp4"></video>
+            </button>
+            <button type="button" class="video-card" aria-label="Reproduzir vídeo dos bastidores, 3 de 5">
+              <video muted playsinline loop preload="none" disablepictureinpicture poster="./assets/videos/bastidores-4.jpg" src="./assets/videos/bastidores-4.mp4"></video>
+            </button>
+            <button type="button" class="video-card" aria-label="Reproduzir vídeo dos bastidores, 4 de 5">
+              <video muted playsinline loop preload="none" disablepictureinpicture poster="./assets/videos/bastidores-6.jpg" src="./assets/videos/bastidores-6.mp4"></video>
+            </button>
+            <button type="button" class="video-card" aria-label="Reproduzir vídeo dos bastidores, 5 de 5">
+              <video muted playsinline loop preload="none" disablepictureinpicture poster="./assets/videos/bastidores-7.jpg" src="./assets/videos/bastidores-7.mp4"></video>
+            </button>
+        </div>
+        <div class="photo-grid media-rail" id="photos" aria-label="Fotografias" role="region" tabindex="0">
+          <figure><a href="./assets/estudio-secretaria.webp" aria-label="Ampliar fotografia da secretária de trabalho"><img src="./assets/estudio-secretaria.webp" width="1040" height="585" alt="Portátil, caderno e chávena sobre a mesa de trabalho." loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/bastidores-evento.webp" aria-label="Ampliar fotografia do evento"><img src="./assets/bastidores-evento.webp" width="1200" height="900" alt="Dois participantes junto à janela com um certificado." loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/bastidores-editor.webp"><img src="./assets/bastidores-editor.webp" width="784" height="480" alt="Editor de código aberto no computador." loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/bastidores-feira.webp"><img src="./assets/bastidores-feira.webp" width="562" height="1000" alt="Um grupo à volta de um portátil numa feira." loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/videos/bastidores-2.jpg"><img src="./assets/videos/bastidores-2.jpg" width="432" height="720" alt="Duas pessoas junto às janelas do estúdio." loading="lazy"></a></figure>
+          <figure><a href="./assets/bastidores-fotografia.webp"><img src="./assets/bastidores-fotografia.webp" width="562" height="1000" alt="Uma participante fotografa junto a um monumento de pedra." loading="lazy" decoding="async"></a></figure>
+          <figure><a href="./assets/bastidores-janela.webp"><img src="./assets/bastidores-janela.webp" width="506" height="900" alt="Uma participante junto às janelas altas de uma sala." loading="lazy" decoding="async"></a></figure>
+        </div>
+      </div>
+    </section>
+    <section class="pricing" id="precos" tabindex="-1" aria-labelledby="price-title">
+      <div class="wrap pricing-layout">
+        <div><h2 id="price-title">Serviços e preços</h2>
+          <p>Preços indicativos. O orçamento final depende do teu projeto.</p>
+        </div>
+        <div class="price-menu">
+          <details name="plano" open>
+            <summary><strong>Página única</strong><span>desde <b>100 €</b></span></summary>
+            <div class="plan-body"><p>Uma página para apresentar um serviço, lançar uma ideia ou reunir os teus contactos.</p><ul><li>Design à medida</li><li>Versão móvel</li><li>Secção de contacto</li></ul>
+            <a class="text-link" href="https://wa.me/34607659839?text=Ol%C3%A1%2C%20M%C3%ADa!%20Gostava%20de%20pedir%20um%20or%C3%A7amento%20para%20P%C3%A1gina%20%C3%BAnica.">Pedir orçamento ↗</a></div>
+          </details>
+          <details name="plano">
+            <summary><strong>Site profissional</strong><span>desde <b>300 €</b></span></summary>
+            <div class="plan-body"><p>Um site com até cinco páginas para apresentar a tua empresa, os teus serviços ou o teu portefólio.</p><ul><li>Estrutura de navegação</li><li>Design à medida</li><li>Formulário de contacto</li></ul>
+            <a class="text-link" href="https://wa.me/34607659839?text=Ol%C3%A1%2C%20M%C3%ADa!%20Gostava%20de%20pedir%20um%20or%C3%A7amento%20para%20Site%20profissional.">Pedir orçamento ↗</a></div>
+          </details>
+          <details name="plano">
+            <summary><strong>Loja online</strong><span>desde <b>500 €</b></span></summary>
+            <div class="plan-body"><p>Uma loja com catálogo, páginas de produto e um percurso de compra pensado para telemóvel.</p><ul><li>Catálogo inicial</li><li>Carrinho</li><li>Configuração do checkout</li></ul>
+            <a class="text-link" href="https://wa.me/34607659839?text=Ol%C3%A1%2C%20M%C3%ADa!%20Gostava%20de%20pedir%20um%20or%C3%A7amento%20para%20Loja%20online.">Pedir orçamento ↗</a></div>
+          </details>
+          <p class="bespoke">Automação e marketing digital sob orçamento.</p>
+          <template id="quote-fields">
+            <form class="quote-form">
+              <label>A tua ideia
+                <textarea name="idea" rows="3" maxlength="1600" required placeholder="O que gostarias de criar?"></textarea>
+              </label>
+              <label>Data pretendida (opcional)
+                <input type="date" name="date">
+              </label>
+              <button type="submit" class="pill">Falar com a Mía ↗</button>
+              <small>Abre o WhatsApp com a mensagem pronta para reveres e enviares.</small>
+            </form>
+          </template>
+        </div>
+      </div>
+    </section>
+    <section class="studio" id="estudio" tabindex="-1" aria-labelledby="studio-title">
+      <div class="wrap studio-grid">
+        <figure class="studio-picture"><img src="./assets/duo.webp" srcset="./assets/duo-small.webp 420w, ./assets/duo.webp 738w" sizes="(max-width: 700px) 90vw, 40vw" width="738" height="984" alt="Mía e Dionisie, a dupla da Wesite, junto a uma janela." loading="lazy" decoding="async"></figure>
+        <div class="studio-copy">
+          <h2 id="studio-title">Por trás da <em>Wesite.</em></h2>
+          <p>Somos a Mía, da Argentina, e o Dionisie, da Moldávia. Começámos com um portátil e a vontade de criar os nossos próprios sites. Foi enquanto estudávamos informática em Portugal que nasceu a Wesite.</p>
+          <p>Ainda durante o curso, criámos um site para uma empresa de construção e barramentos. Hoje desenhamos portefólios, sites para empresas e lojas online.</p>
+          <a class="text-link" href="#contacto">Falar connosco <span class="arrow" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <article class="wrap developer-profile" aria-labelledby="dionisie-title">
+        <button type="button" class="developer-portrait" aria-label="Inclinar o retrato de Dionisie"><span class="portrait-frame"><img src="./assets/dionisie.jpg" width="3024" height="4032" alt="Dionisie ao ar livre, ao pôr do sol." loading="lazy" decoding="async"></span></button>
+        <div class="developer-intro">
+          <p>Programador principal</p>
+          <h3 id="dionisie-title">Dionisie</h3>
+          <p>É o Dionisie quem dá vida aos nossos designs. Escreve o código que faz cada página, botão e interação funcionar.</p>
+        </div>
+      </article>
+      <article class="wrap developer-profile" aria-labelledby="mia-title">
+        <button type="button" class="developer-portrait" aria-label="Inclinar o retrato de Mía"><span class="portrait-frame"><img src="./assets/mia.jpg" width="1200" height="1600" alt="Mía na praia, junto ao mar." loading="lazy" decoding="async"></span></button>
+        <div class="developer-intro">
+          <p>Comunicação e desenvolvimento</p>
+          <h3 id="mia-title">Mía</h3>
+          <p>É com a Mía que falas sobre a tua ideia. Ela organiza cada etapa do projeto, gere as redes sociais da Wesite e também programa os sites com o Dionisie.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="contact" id="contacto" tabindex="-1" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <h2 id="contact-title">Vamos dar vida à tua ideia?</h2>
+      <div class="contact-links">
+        <a class="contact-email" href="mailto:wesiteofc@gmail.com">wesiteofc@gmail.com</a>
+        
+        <div class="socials">
+          <a class="social-link" href="https://www.instagram.com/_wesite/">Instagram <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="social-link" href="https://www.tiktok.com/@wesite_">TikTok <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap footer-meta">
+      <a href="#inicio" class="wordmark" aria-label="Wesite, início">wesite<span class="brand-star" aria-hidden="true">✦</span></a>
+      <a href="#inicio" class="back-top">Voltar ao início <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <dialog class="photo-viewer" aria-label="Galeria dos bastidores">
+    <button class="viewer-close" type="button" aria-label="Fechar fotografia" autofocus>×</button>
+    <img class="viewer-image" alt="">
+    <div class="viewer-controls">
+      <button type="button" data-step="-1" aria-label="Fotografia anterior">&larr;</button>
+      <button type="button" data-step="1" aria-label="Fotografia seguinte">&rarr;</button>
+    </div>
+  </dialog>
+</body>
+</html>
